@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrp-go/v5 instead.
 module github.com/xmidt-org/wrp-go/v5
 
 go 1.26.5
